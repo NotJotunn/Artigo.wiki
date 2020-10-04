@@ -1,1 +1,0 @@
-Place holder, por favor avance para a página "Artigo"
