@@ -1,1 +1,1 @@
-Welcome to the Artigo wiki!
+Place holder, por favor avance para a página "Artigo"
