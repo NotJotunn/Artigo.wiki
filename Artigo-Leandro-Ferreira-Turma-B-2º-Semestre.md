@@ -1,3 +1,39 @@
+                                                        Centro Universitário de Brasília
+
+                                                               Leandro Ferreira
+
+
+
+
+
+
+
+
+
+
+
+                                                        Entrevista com membros do Core
+
+                                                        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Apresentação:**
 
   Este artigo conterá tentará demonstrar da POV do grupo do Core, como que foi o processo de aprendizado de seus membros, quais foram suas dificuldades, seus interesses pessoais no processo de criação de um OS que até então nunca haviam e as oportunidades tomadas no seu decorrer. Tal projeto, criado pelo professor Aderbal.
